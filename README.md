@@ -2,9 +2,11 @@
 
 <img src="assets/header.png" alt="Arseni Alioshyn, AI Engineer and Full-Stack Developer: AI agents and automation for real office work, a person approves the result" width="100%" />
 
-<a href="https://automation-capsules.vercel.app"><img src="https://img.shields.io/badge/Automation_examples-131313?style=for-the-badge" alt="Automation examples" /></a>
-<a href="https://arseni-portfolio-3d.vercel.app"><img src="https://img.shields.io/badge/3D_portfolio-131313?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D portfolio" /></a>
-<a href="https://linkedin.com/in/arsenialioshyn"><img src="https://img.shields.io/badge/LinkedIn-131313?style=for-the-badge" alt="LinkedIn" /></a>
+<br>
+
+<a href="https://automation-capsules.vercel.app"><img src="https://img.shields.io/badge/Automation_examples-F1EFE9?style=for-the-badge" alt="Automation examples" /></a>
+<a href="https://arseni-portfolio-3d.vercel.app"><img src="https://img.shields.io/badge/3D_portfolio-F1EFE9?style=for-the-badge&logo=threedotjs&logoColor=131313" alt="3D portfolio" /></a>
+<a href="https://linkedin.com/in/arsenialioshyn"><img src="https://img.shields.io/badge/LinkedIn-F1EFE9?style=for-the-badge" alt="LinkedIn" /></a>
 
 AI Agents · LLM · RAG · MCP · LangGraph · n8n · Python · TypeScript · React · .NET<br>
 Poznań, Poland
