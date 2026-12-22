@@ -35,6 +35,8 @@ Poznań, Poland
 
 **11 examples of office work done with less effort:** orders from email, supplier invoices, quotes, support tickets, answers from company documents. All examples use invented test data.
 
+<a href="https://automation-capsules.vercel.app"><img src="assets/automations.gif" alt="Scrolling through the automation examples: orders from email, invoices, quotes, support tickets" width="100%" /></a>
+
 ### 🏠 [3D Portfolio](https://github.com/Gars0128/arseni-portfolio-3d) · [Open it live ↗](https://arseni-portfolio-3d.vercel.app)
 
 **My real desk, rebuilt in React Three Fiber.** Click the monitor to open my projects, CV and a mini-game.
