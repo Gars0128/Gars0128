@@ -1,21 +1,15 @@
 <div align="center">
 
-<a href="https://arseni-portfolio-3d.vercel.app">
-  <img src="assets/room.webp" alt="My desk rebuilt in 3D — click to open the interactive portfolio" width="100%" />
-</a>
+<img src="assets/header.png" alt="Arseni Alioshyn, AI Engineer and Full-Stack Developer: AI agents and automation for real office work, a person approves the result" width="100%" />
 
-# Hi, I'm Arseni 👋
+<a href="https://automation-capsules.vercel.app"><img src="https://img.shields.io/badge/Automation_examples-131313?style=for-the-badge" alt="Automation examples" /></a>
+<a href="https://arseni-portfolio-3d.vercel.app"><img src="https://img.shields.io/badge/3D_portfolio-131313?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D portfolio" /></a>
+<a href="https://linkedin.com/in/arsenialioshyn"><img src="https://img.shields.io/badge/LinkedIn-131313?style=for-the-badge" alt="LinkedIn" /></a>
 
-**AI Engineer** · LLM agents & automation · Python · TypeScript/React · C#/.NET · Poznań, Poland
-
-<a href="https://arseni-portfolio-3d.vercel.app"><img src="https://img.shields.io/badge/Open_my_3D_portfolio-ff115e?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Open my 3D portfolio" /></a>
-<a href="https://linkedin.com/in/arsenialioshyn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+AI Agents · LLM · RAG · MCP · LangGraph · n8n · Python · TypeScript · React · .NET<br>
+Poznań, Poland
 
 </div>
-
----
-
-I build AI that does real office work: it reads emails, calls and documents, prepares the result, and a person approves it.
 
 ## Featured projects
 
@@ -31,15 +25,21 @@ I build AI that does real office work: it reads emails, calls and documents, pre
 
 **From a messy client call to reviewed Jira tickets.** Every requirement is backed by the client's own words, and conflicts with the agreed scope go to a person.
 
-`Python` `RAG` `TypeScript` `Jira`
+`Python` `LangGraph` `RAG` `TypeScript` `Jira`
 
 <a href="https://tiro-six-theta.vercel.app"><img src="https://raw.githubusercontent.com/Gars0128/Jira-Agent/main/docs/demo/tiro-demo.gif" alt="Tiro turns a client call into a board of Jira tickets that a person reviews" width="100%" /></a>
+
+### ⚙️ [Automations for your business ↗](https://automation-capsules.vercel.app)
+
+**11 examples of office work done with less effort:** orders from email, supplier invoices, quotes, support tickets, answers from company documents. All examples use invented test data.
 
 ### 🏠 [3D Portfolio](https://github.com/Gars0128/arseni-portfolio-3d) · [Open it live ↗](https://arseni-portfolio-3d.vercel.app)
 
 **My real desk, rebuilt in React Three Fiber.** Click the monitor to open my projects, CV and a mini-game.
 
 `React` `TypeScript` `Three.js`
+
+<a href="https://arseni-portfolio-3d.vercel.app"><img src="assets/room.webp" alt="My desk rebuilt in 3D: click to open the interactive portfolio" width="100%" /></a>
 
 ---
 
@@ -51,4 +51,4 @@ I build AI that does real office work: it reads emails, calls and documents, pre
 
 ## Stack
 
-`Python` `FastAPI` `Temporal` `n8n` `OpenAI / Anthropic APIs` `C#` `ASP.NET Core` `EF Core` `React` `TypeScript` `Three.js` `Docker` `Playwright`
+`Python` `FastAPI` `LangGraph` `RAG` `MCP` `Temporal` `n8n` `Make` `OpenAI / Anthropic APIs` `C#` `ASP.NET Core` `EF Core` `SQL` `React` `TypeScript` `Three.js` `Docker` `Playwright`
